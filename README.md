@@ -1,5 +1,7 @@
 # Chalk Tweaks
 
+> **Retired.** Chalk Tweaks is now built into [TheTechMonkey/Chalk](https://github.com/TheTechMonkey/Chalk), a 26.4 fork of Chalk with longer-lasting chalk, the hand-drawn arrows and all 16 colors. Use that instead; it won't start alongside this mod.
+
 A small add-on for [Chalk](https://modrinth.com/mod/chalk) on Fabric, Minecraft 26.4.
 
 - **Chalk lasts 4 times longer.** Every chalk stick, normal and glow, in every color, gets 256 marks instead of 64.
